@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>愤怒的小鸟 - 网页版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🐦 愤怒的小鸟</h1>
+            <div class="score-board">
+                <div class="score">得分: <span id="score">0</span></div>
+                <div class="birds-left">剩余小鸟: <span id="birds-left">3</span></div>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <p>拖动小鸟后松开发射！消灭所有绿猪获胜！</p>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div class="controls">
+            <button id="resetBtn" class="btn">重新开始</button>
+            <button id="nextLevelBtn" class="btn" style="display:none;">下一关</button>
+        </div>
+
+        <div id="gameOver" class="modal" style="display:none;">
+            <div class="modal-content">
+                <h2 id="gameOverTitle">游戏结束</h2>
+                <p id="gameOverMessage"></p>
+                <p id="finalScore"></p>
+                <button id="restartBtn" class="btn">重新开始</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
